@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180" fill="none">
+  <rect width="240" height="180" rx="14" fill="#FDF2F8"/>
+  <rect x="64" y="64" width="112" height="52" rx="10" fill="#DB2777"/>
+  <rect x="76" y="76" width="14" height="10" rx="2" fill="#FCE7F3"/>
+  <rect x="96" y="76" width="14" height="10" rx="2" fill="#FCE7F3"/>
+  <rect x="116" y="76" width="14" height="10" rx="2" fill="#FCE7F3"/>
+  <rect x="136" y="76" width="28" height="10" rx="2" fill="#FCE7F3"/>
+  <rect x="76" y="94" width="88" height="10" rx="2" fill="#FCE7F3"/>
+  <text x="120" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#9D174D">Mech Keyboard</text>
+</svg>

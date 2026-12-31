@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" width="240" height="180" fill="none">
+  <rect width="240" height="180" rx="14" fill="#FEF3C7"/>
+  <rect x="88" y="38" width="64" height="92" rx="16" fill="#D97706"/>
+  <rect x="98" y="54" width="44" height="60" rx="8" fill="#FFFBEB"/>
+  <circle cx="120" cy="84" r="12" fill="#F59E0B"/>
+  <text x="120" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#92400E">Smart Watch</text>
+</svg>
