@@ -1,6 +1,7 @@
 import Head from "next/head";
 import Link from "next/link";
 import Image from "next/image";
+import { useUser } from "../context/UserContext";
 
 const features = [
   {
@@ -34,6 +35,8 @@ const features = [
 ];
 
 export default function HomePage() {
+  const { user } = useUser();
+
   return (
     <>
       <Head>
@@ -62,7 +65,7 @@ export default function HomePage() {
           <div className="mt-7 flex flex-wrap gap-3">
             <Link
               href="/dashboard"
-              prefetch={true}
+              prefetch={Boolean(user)}
               className="rounded-lg bg-indigo-500 px-5 py-2.5 text-sm font-semibold text-white shadow transition hover:bg-indigo-400"
             >
               Open Protected Dashboard
@@ -104,7 +107,7 @@ export default function HomePage() {
             </div>
             <Link
               href={item.href}
-              prefetch={true}
+              prefetch={item.href === "/dashboard" ? Boolean(user) : true}
               className="mt-5 inline-flex items-center text-sm font-semibold text-indigo-600 hover:text-indigo-800"
             >
               {item.cta} →

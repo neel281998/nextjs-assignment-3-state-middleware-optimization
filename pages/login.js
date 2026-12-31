@@ -32,7 +32,7 @@ export default function LoginPage() {
 
     try {
       await login({ name, email, password });
-      router.push(redirectTarget);
+      window.location.assign(redirectTarget);
     } catch (err) {
       setError(err.message);
     } finally {

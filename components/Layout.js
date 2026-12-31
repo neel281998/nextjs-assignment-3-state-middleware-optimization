@@ -5,10 +5,10 @@ import { useRouter } from "next/router";
 import { useUser } from "../context/UserContext";
 
 const navItems = [
-  { href: "/", label: "Home" },
-  { href: "/products", label: "Products" },
-  { href: "/news", label: "News (ISR)" },
-  { href: "/dashboard", label: "Dashboard" },
+  { href: "/", label: "Home", protected: false },
+  { href: "/products", label: "Products", protected: false },
+  { href: "/news", label: "News (ISR)", protected: false },
+  { href: "/dashboard", label: "Dashboard", protected: true },
 ];
 
 export default function Layout({ children }) {
@@ -23,7 +23,7 @@ export default function Layout({ children }) {
 
   const handleLogout = async () => {
     await logout();
-    router.push("/login");
+    window.location.assign("/login");
   };
 
   return (
@@ -51,7 +51,7 @@ export default function Layout({ children }) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  prefetch={true}
+                  prefetch={item.protected ? Boolean(user) : true}
                   aria-current={active ? "page" : undefined}
                   className={`rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
                     active
@@ -123,7 +123,7 @@ export default function Layout({ children }) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  prefetch={true}
+                  prefetch={item.protected ? Boolean(user) : true}
                   onClick={() => setMenuOpen(false)}
                   className={`rounded-lg px-3.5 py-2 text-sm font-medium ${
                     isActive(item.href) ? "bg-indigo-600 text-white" : "text-slate-700 hover:bg-slate-100"
